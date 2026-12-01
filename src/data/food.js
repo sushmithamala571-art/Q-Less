@@ -18,7 +18,7 @@ export let foods = [
     price: 30,
     category: 'South Indian',
     description: 'Soft steamed rice cakes with chutney.',
-    image: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1680359871322-aabe6b33eff5?q=80&w=869&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
     alt: 'Steamed idli served with sambar and chutney',
     tag: '',
   },
