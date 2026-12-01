@@ -38,7 +38,7 @@ export let foods = [
     price: 40,
     category: 'South Indian',
     description: 'Puffy fried bread with potato curry.',
-   image: 'https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Puri_Chutni.JPG/640px-Puri_Chutni.JPG',
+   image: 'https://commons.wikimedia.org/wiki/Special:FilePath/Puri.jpg?width=640',
     alt: 'Fluffy poori served with curry',
     tag: '',
   },
